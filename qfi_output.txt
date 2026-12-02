@@ -1,0 +1,6 @@
+Exact SLD system vs minimized purification QFI: 64 rational triples passed
+Sample with sqrt(eta)=1/2, exp(2*r)=2, bath=1: 46/39
+Fock contraction on coherent signal superposition: 36 triples, 145 pair occupations
+Max absolute error in generator second moment: 2.13e-14
+Max norm of environment-contracted derivative: 1.42e-16
+PASS

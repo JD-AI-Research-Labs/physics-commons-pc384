@@ -1,0 +1,10 @@
+One use, endpoint pair, caps 1/4: SDP 0.160990373, Helstrom probe 0.160990373
+Two vacuum rounds, output caps 1/2: SDP 0.234375000, classical 0.234375000
+Two adaptive rounds, interior pair, caps 1: SDP 0.239283824; one round 0.263599469
+Energy sums under hypotheses: 0.500000000, 0.500000000
+Max affine residual 4.53e-14; minimum PSD eigenvalue -6.95e-11
+Analytic gap bound, n=2, base 100: 0.2573557 (SDP at these sizes not run)
+Analytic gap bound, n=2, base 10000: 0.0279460 (SDP at these sizes not run)
+Analytic gap bound, n=2, base 1000000: 0.0028249 (SDP at these sizes not run)
+Exact full-space bracket, n=2, eta=(1/4,3/4), bath=1, N=1/20000: [653151/1960000, 841/2450]
+PASS
